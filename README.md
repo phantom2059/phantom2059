@@ -15,6 +15,7 @@
 
 | Year | Competition | Result |
 |------|------------|--------|
+| 2026 | **AI Challenge** — LLM context optimization for medical protocol evaluation · team ICEQ | 🥇 **1st place** · ₽1,000,000 team prize · [official results](https://www.sberbank.com/ru/news-and-media/press-releases/article?blockID=7&lang=ru&newsID=53de962d-bbf5-4e7e-810d-14b93c772c33&regionID=77&type=NEWS) |
 | 2026 | **Открой#Моспром** — LinQ case · team ICEQ | 🥈 **2nd place** · ₽150,000 |
 | 2026 | **E-CUP 2026** — Ozon Tech ML championship · LTV prediction · team ICEQ | **Top 4** of 5 finalist teams |
 | 2026 | **Yandex ML Challenge** — Young Con 2026 · federal ML competition | **Top 12** of 100 finalists · prize zone (top-15) |
