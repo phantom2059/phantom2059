@@ -13,18 +13,21 @@
 
 ## Achievements
 
+## Achievements
+
 | Year | Competition | Result |
-|------|------------|--------|
-| 2026 | **AI Challenge** — LLM context optimization for medical protocol evaluation · team ICEQ | 🥇 **1st place** · ₽1,000,000 team prize · [official results](https://www.sberbank.com/ru/news-and-media/press-releases/article?blockID=7&lang=ru&newsID=53de962d-bbf5-4e7e-810d-14b93c772c33&regionID=77&type=NEWS) |
-| 2026 | **Открой#Моспром** — LinQ case · team ICEQ | 🥈 **2nd place** · ₽150,000 |
-| 2026 | **E-CUP 2026** — Ozon Tech ML championship · LTV prediction · team ICEQ | **Top 4** of 5 finalist teams |
-| 2026 | **Yandex ML Challenge** — Young Con 2026 · federal ML competition | **Top 12** of 100 finalists · prize zone (top-15) |
-| 2026 | **NTO "Big Data & ML"** — Национальная технологическая олимпиада | 🥇 **1st place** team · **Top 8** individual |
-| 2026 | **NTO "Artificial Intelligence"** | 🥈 **Prize winner** · individual standings |
-| 2026 | **Data Fusion Contest 2026** — Companion · team ICEQ | 🥇 **Winner** · ₽50,000 prize pool|
-| 2026 | **NEOAI 2026 National Selection** — Сбер Университет | **Finalist** · in-person selection round |
-| 2025 | **TenderHack** — Novosibirsk | 🥇 **1st place** · ₽500,000 prize pool |
-| 2025 | **Russian AI Olympiad** — Всероссийская олимпиада по ИИ | **Top 50 finalist** out of 55,000+ participants |
+| --- | --- | --- |
+| 2026 | AI Challenge · LLM context optimization for medical protocol evaluation | 🥇 1st in the case, team ICEQ · ₽1,000,000 team prize · [Results](https://www.sberbank.com/ru/news-and-media/press-releases/article?blockID=7&lang=ru&newsID=53de962d-bbf5-4e7e-810d-14b93c772c33&regionID=77&type=NEWS) · [Prize rules, §6.1](https://davmedia.cups.online/project_links/52/id_4__7bfd094e1bf00410c4998edb8d49da6e_53ao4Cd.pdf#page=40) |
+| 2026 | Открой#Моспром · LinQ case | 🥈 2nd in the case, team ICEQ · ₽150,000 team prize · [Results](https://t.me/LinQ_H/354) · [Prize rules](https://firsts3.ru/mosprom-2026/public/documents/polozhenie-mosprom-2026.pdf#page=13) |
+| 2026 | Ozon Tech E-CUP · predicting search users’ lifetime value | Finalist · 2nd on the track leaderboard, team ICEQ · [Leaderboard](https://ods.ai/competitions/e-cup-2026-search/leaderboard) |
+| 2026 | Yandex ML Challenge · Young Con | 12th in the published top 15 · [Results](https://t.me/YoungCon_fest/1037) |
+| 2026 | National Technology Olympiad · Big Data & Machine Learning | 🥇 1st place, team ICEQ · individual winner · [Results](https://ntcontest.ru/about/results/results2026/) |
+| 2026 | National Technology Olympiad · Artificial Intelligence | Individual prize winner · [Results](https://ntcontest.ru/about/results/results2026/) |
+| 2026 | Data Fusion Contest · Companion award for an open-source solution | Winner, team ICEQ · ₽50,000 team prize · [Award rules](https://ods.ai/competitions/data-fusion2026-companion) |
+| 2026 | NEOAI · national selection for the International Olympiad in AI | In-person finalist · [Selection format](https://cu.ru/olympiad/ioai) |
+| 2025 | TenderHack · Novosibirsk | 🥇 1st place, team ICEQ · ₽500,000 team prize · [Leaderboard](https://tenderhack.ru/nsk) · [Team members](https://altairdonso.ru/2025/10/29/vypuskniki-altaira-pobediteli-tender-hack/) |
+| 2025 | All-Russian AI Olympiad | National finalist · 31,154 participants · [Finalist roster](https://ai.edu.gov.ru/check) · [2025 results](https://ai.edu.gov.ru/2025) |
+
 ---
 
 ## Stack
