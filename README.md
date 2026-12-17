@@ -13,8 +13,6 @@
 
 ## Achievements
 
-## Achievements
-
 | Year | Competition | Result |
 | --- | --- | --- |
 | 2026 | AI Challenge · LLM context optimization for medical protocol evaluation | 🥇 1st in the case, team ICEQ · ₽1,000,000 team prize · [Results](https://www.sberbank.com/ru/news-and-media/press-releases/article?blockID=7&lang=ru&newsID=53de962d-bbf5-4e7e-810d-14b93c772c33&regionID=77&type=NEWS) · [Prize rules, §6.1](https://davmedia.cups.online/project_links/52/id_4__7bfd094e1bf00410c4998edb8d49da6e_53ao4Cd.pdf#page=40) |
